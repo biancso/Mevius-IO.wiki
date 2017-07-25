@@ -1,7 +1,3 @@
-Descriptions for MeviusPacket
-============================
-
-
 # MeviusPacket
  All Packets are based on MeviusPacket.
  
@@ -26,8 +22,8 @@ Descriptions for MeviusPacket
 ---------------------------------------
 
 
- # Usage
+# Usage
  
- > ## MeviusTextPacket
+> ## MeviusTextPacket
 
  
