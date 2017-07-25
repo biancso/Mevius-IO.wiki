@@ -15,3 +15,12 @@
  MeviusEncryptedPacket epacket = new MeviusEncryptedPacket(packet, key);
  client.getOutputStream().sendPacket(epacket);
  ```
+ and then your client will be receive MeviusEncryptedPacket. and you can decrypt your packet like this
+
+ ```java
+ MeviusPacket packet = client.getInputStream().readPacket();
+ if (packet instanceof MeviusEncryptedPacket) {
+ MeviusEncryptedPacket epacket = (MeviusEncryptedPacket) packet;
+ MeviusPacket packet = epacket.decrypt(YOUR_MEVIUS_CIPHER_KEY); // This will return MeviusPacket which has been decrypted
+ }
+ ```
