@@ -6,4 +6,5 @@
  Here is some example.
  ```java
  MeviusImagePacket packet = new MeviusImagePacket("path/to/img.jpg");
+ client.getOutputStream().sendPacket(packet);
 ```
