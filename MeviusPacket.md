@@ -13,6 +13,14 @@ Descriptions for MeviusPacket
    - The packet which can transfer files by byteArray
  - MeviusImagePacket
    - The packet which can transfer images by byteArray
-
+ - MeviusObjectPacket
+   - The packet which can transfer Serializable object by object
+ - MeviusResponsablePacket 
+   - Basic material of MeviusRequestPacket
+   - Provide packet timeout
+ - MeviusResponsePacket
+   - The packet which give response for MeviusRequestPacket
+ - MeviusTextPacket
+   - The packet which can transfer text data
 
  
