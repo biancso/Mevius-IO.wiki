@@ -20,7 +20,7 @@ Descriptions for MeviusPacket
    - Provide packet timeout
  - MeviusResponsePacket
    - The packet which give response for MeviusRequestPacket
- - MeviusTextPacket
+ - [MevisTextPacket](https://github.com/biancso/Mevius/wiki/MeviusPacket#meviustextpacket)
    - The packet which can transfer text data
 
 ---------------------------------------
