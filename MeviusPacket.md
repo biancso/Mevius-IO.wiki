@@ -35,5 +35,12 @@
  packet.toString(); // Only works for MeviusTextPacket
  ```
 > ## MeviusFilePacket
- 
+ How to create new MeviusFilePacket?
+ ```java
+ MeviusFilePacket packet = new MeviusFilePacket(new File("path/to/file"));
+ ```
+ how to receive file from packet?
+ ```java
+ packet.write(new File("path/to/file"));
+ ```
  
