@@ -25,5 +25,15 @@
 # Usage
  
 > ## MeviusTextPacket
-
+ How to create new MeviusTextPacket?
+ ```java
+ MeviusTextPacket packet = new MeviusTextPacket(YOUR_PACKET_DATA);
+ ```
+ how to receive data from packet?
+ 
+ ```java
+ packet.toString(); // Only works for MeviusTextPacket
+ ```
+> ## MeviusFilePacket
+ 
  
