@@ -7,6 +7,7 @@
    - Basic material of Encryption for MeviusPackets
  - [MeviusFilePacket](https://github.com/biancso/Mevius/wiki/MeviusPacket#meviusfilepacket)
    - The packet which can transfer files by byteArray
+   - Recommend to send file under 10MB. It will takes much time
  - MeviusImagePacket
    - The packet which can transfer images by byteArray
  - MeviusObjectPacket
